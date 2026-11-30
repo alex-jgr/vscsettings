@@ -5,50 +5,56 @@
     "dark": "Base16 Primer Dark"
   },
 
-  "experimental.theme_overrides": {
-    "editor.gutter.background": "#000",
-    "syntax": {
-      "function": {
-        "font_style": "italic",
-        "color": "#00FFF5"
+  "theme_overrides": {
+    "Base16 Primer Dark": {
+      "editor.background": "#09021a",
+      "editor.foreground": "#b3b3b3",
+      "panel.background": "#06000f",
+      "tab_bar.background": "#0e0e0e",
+      "status_bar.background": "#0e0e0e",
+      "syntax": {
+        "function": {
+          "font_style": "italic",
+          "color": "#00FFF5"
+        },
+        "comment": {
+          "font_style": "italic",
+          "color": "#37873d"
+        },
+        "keyword": {
+          "color": "#ff0066"
+        },
+        "number": {
+          "color": "#5FDC00"
+        },
+        "punctuation.bracket": {
+          "color": "#ff9966"
+        },
+        "punctuation.delimiter": {
+          "color": "#6EA4DB"
+        },
+        "operator": {
+          "color": "#6EA4DB"
+        },
+        "type": {
+          "font_style": "italic",
+          "color": "#ff9933"
+        },
+        "variable": {
+          "color": "#0066ff"
+        },
+        "constant": {
+          "color": "#006FDB"
+        },
+        "property": {
+          "color": "#E3D034"
+        },
+        "string": {
+          "color": "#ff66ff"
+        }
       },
-      "comment": {
-        "font_style": "italic",
-        "color": "#326135"
-      },
-      "keyword": {
-        "color": "#ff0066"
-      },
-      "number": {
-        "color": "#5FDC00"
-      },
-      "punctuation.bracket": {
-        "color": "#ff9966"
-      },
-      "punctuation.delimiter": {
-        "color": "#6EA4DB"
-      },
-      "operator": {
-        "color": "#6EA4DB"
-      },
-      "type": {
-        "font_style": "italic",
-        "color": "#ff9933"
-      },
-      "variable": {
-        "color": "#0066ff"
-      },
-      "constant": {
-        "color": "#006FDB"
-      },
-      "property": {
-        "color": "#E3D034"
-      },
-      "string": {
-        "color": "#ff66ff"
-      }
-    },
-    "terminal.background": "#000000",
-    "terminal.foreground": "#33cc33"
+      "terminal.background": "#000000",
+      "terminal.foreground": "#33cc33"
+    }
   }
 }
