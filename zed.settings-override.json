@@ -1,13 +1,59 @@
 {
+  "agent": {
+    "default_model": {
+      "provider": "copilot_chat",
+      "model": "gpt-5.6-luna",
+      "enable_thinking": true,
+      "effort": "high"
+    },
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "when_closing_with_no_tabs": "keep_window_open",
+  "markdown_preview": {
+    "code_font_family": "JetBrainsMono Nerd Font",
+    "font_family": "JetBrainsMono Nerd Font"
+  },
+  "agent_ui_font_size": 12.0,
+  "ui_font_family": "JetBrainsMono Nerd Font",
+  "buffer_line_height": "comfortable",
+  "icon_theme": "Material Icon Theme",
+  "terminal": {
+    "font_size": 14.0
+  },
+  "minimap": {
+    "show": "always"
+  },
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "line_ending": "prefer_lf",
+  "indent_guides": {
+    "enabled": true
+  },
+  "tab_size": 2,
+  "agent_servers": {
+    "github-copilot-cli": {
+      "type": "registry"
+    }
+  },
+
+  "ui_font_size": 14.0,
+  "buffer_font_size": 12.0,
+
   "theme": {
-    "mode": "system",
-    "light": "One Light",
-    "dark": "Base16 Primer Dark"
+    "mode": "dark",
+    "light": "Ayu Mirage",
+    "dark": "Ayu Dark",
   },
 
   "theme_overrides": {
-    "Base16 Primer Dark": {
-      "editor.background": "#09021a",
+    "Ayu Dark": {
+      "editor.background": "#060112",
       "editor.foreground": "#b3b3b3",
       "panel.background": "#06000f",
       "tab_bar.background": "#0e0e0e",
@@ -22,7 +68,7 @@
           "color": "#37873d"
         },
         "keyword": {
-          "color": "#ff0066"
+          "color": "#8b26ff"
         },
         "number": {
           "color": "#5FDC00"
